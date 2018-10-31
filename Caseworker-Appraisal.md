@@ -61,8 +61,68 @@ and keep them in focus in his/ her work?
 
 
 3. How best does the Caseworker listen to and express feelings and emotions in an
-appropriate way, know their signs of stress, and learn to manage stress to release
+appropriate way, know their signs of stress and learn to manage stress to release
 tension and act effectively?
+
+4. Does the Caseworker communicate effectively with children from diverse
+backgrounds and avoid stereotypical responses and shows an openness and
+interest in learning about other cultures?
+
+5. Is the Caseworker able to examine difficult issues from different perspectives,
+gather relevant information and check assumptions against facts before making
+decisions?
+
+
+6. Does the Caseworker apply the principles of negotiation aiming for a ‘win’-win’
+outcome, present or propose alternative ways of doing things to others and deal
+with problems as they occur and support others in solving problems.
+
+
+7. To what extent does the Caseworker adhere to Case management principles and
+ethics?
+
+
+8. To what extent does the Caseworker document and store all the vital case
+management information?
+
+
+9. Does the Caseworker monitor own work and seek to learn from their work and
+supervision sessions to be more effective?
+
+
+10. To what extent does the Caseworker meet deadlines and how does the Caseworker
+manage and use his or her time?
+
+
+11. To what extent is the Caseworker able to work with minimum supervision?
+
+
+12. To what extent does the Caseworker to contribute to team development; respect
+others’ opinions; promote their skills with joint action; give and receive constructive
+feedback?
+
+
+13. To what extent does the Caseworker adhere to Agency policies, standards, and
+procedures?
+
+
+14. General comments on Caseworker’s performance.
+Section 3: Way Forward (To be filled in after discussions between the Caseworker
+and his/her supervisor).
+
+1. Agreed job targets for the next period /year.
+
+2. Agreed areas of improvement.
+
+3. Agreed areas of support.
+
+4. Others ……………………………………………………………………………………
+
+Agreed on by: ………………………………Caseworker ……………….............…
+
+Immediate Supervisor: ……………….............………………........................................
+
+Date: ……………………….. Date: ………………….....…….
 
 
 
